@@ -1,0 +1,15 @@
+m 4 uniform 602 603
+rejected shift -2
+rejected shift 2
+m 4 linear 898 899
+rejected shift -2
+rejected shift 2
+m 4 layer 1316 1317
+rejected shift -2
+rejected shift 2
+m 6 uniform 272 273
+m 6 linear 600 601
+m 6 layer 1184 1185
+m 8 uniform 153 154
+m 8 linear 524 525
+m 8 layer 1126 1127
